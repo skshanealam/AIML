@@ -9,11 +9,6 @@ A clean, monochrome (black-and-white) working example of an AI Sales Agent built
 ### Desktop View — Pre-loaded 18% GST Quote Example
 ![AI Sales Agent desktop view showing the black-and-white interface, step-by-step tool trace, 18% GST quote table, and INR pipeline panel](./docs/screenshots/agent-demo-desktop.png)
 
-### Live Agent Action — Creating a New Deal
-![AI Sales Agent live action creating a ₹3,20,000 Proposal deal for Kaveri Textiles and updating open pipeline totals](./docs/screenshots/agent-live-action.png)
-
-
-
 ## What It Demonstrates
 
 - **Step-by-step agent execution:** Every response shows the exact tool calls performed (for example, searching accounts, checking the catalog, computing GST, or creating a deal).
