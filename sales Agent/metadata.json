@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Sales",
+  "description": "AI Sales Agent and revenue pipeline workspace backed by Cloud SQL PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

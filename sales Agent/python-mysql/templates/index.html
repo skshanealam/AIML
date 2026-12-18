@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Sales Agent — Python &amp; MySQL (India · INR &amp; GST)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-title">AI Sales Agent</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-sub">Python &amp; MySQL · India (INR &amp; GST)</span>
+        </div>
+        <button id="reset-btn" type="button" class="btn-outline">Reset</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="panel chat-panel" aria-label="AI Sales Agent conversation">
+        <div class="panel-head">
+          <h1>Live Sales Agent (India · INR &amp; GST)</h1>
+          <p>See each step the agent executes against MySQL as it checks records, computes 18% GST quotes, or updates deals.</p>
+        </div>
+
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <div id="error-banner" class="error-banner" role="alert" hidden></div>
+
+        <div class="prompts">
+          <p class="prompts-label">Try asking the agent</p>
+          <div id="prompt-grid" class="prompt-grid"></div>
+        </div>
+
+        <form id="chat-form" class="composer">
+          <label class="sr-only" for="prompt-input">Ask the AI sales agent</label>
+          <input
+            id="prompt-input"
+            type="text"
+            maxlength="2000"
+            placeholder="Ask for a GST quote, create a deal, update a stage, or schedule a follow-up..."
+            autocomplete="off"
+          />
+          <button id="send-btn" type="submit" class="btn-primary" disabled>Send</button>
+        </form>
+      </section>
+
+      <aside class="panel records-panel" aria-label="Live MySQL sales records">
+        <div class="kpi-row">
+          <div class="kpi">
+            <span class="kpi-label">Open pipeline</span>
+            <strong id="kpi-open" class="kpi-value">₹0</strong>
+          </div>
+          <div class="kpi">
+            <span class="kpi-label">Forecast</span>
+            <strong id="kpi-forecast" class="kpi-value">₹0</strong>
+          </div>
+          <div class="kpi">
+            <span class="kpi-label">Closed won</span>
+            <strong id="kpi-won" class="kpi-value">₹0</strong>
+          </div>
+        </div>
+
+        <div class="tabs-wrap">
+          <div id="tabs" class="tabs" role="tablist">
+            <button type="button" class="tab active" data-tab="deals" role="tab" aria-selected="true">Deals <span id="count-deals">0</span></button>
+            <button type="button" class="tab" data-tab="accounts" role="tab" aria-selected="false">Customers <span id="count-accounts">0</span></button>
+            <button type="button" class="tab" data-tab="products" role="tab" aria-selected="false">Catalog <span id="count-products">0</span></button>
+            <button type="button" class="tab" data-tab="activities" role="tab" aria-selected="false">Tasks <span id="count-activities">0</span></button>
+          </div>
+        </div>
+
+        <ul id="records-list" class="records-list"></ul>
+
+        <div class="records-foot">Connected to MySQL · INR &amp; 18% GST sample data</div>
+      </aside>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+  </body>
+</html>
