@@ -12,8 +12,7 @@ A clean, monochrome (black-and-white) working example of an AI Sales Agent built
 ### Live Agent Action — Creating a New Deal
 ![AI Sales Agent live action creating a ₹3,20,000 Proposal deal for Kaveri Textiles and updating open pipeline totals](./docs/screenshots/agent-live-action.png)
 
-### Mobile View
-![AI Sales Agent mobile responsive layout](./docs/screenshots/agent-demo-mobile.png)
+
 
 ## What It Demonstrates
 
